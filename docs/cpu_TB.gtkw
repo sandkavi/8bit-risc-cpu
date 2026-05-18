@@ -1,0 +1,32 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Mon May 18 16:52:47 2026
+[*]
+[dumpfile] "C:\Users\KAVIN\OneDrive\VLSI_Projects\CPU\docs\cpu_TB.vcd"
+[savefile] "C:\Users\KAVIN\OneDrive\VLSI_Projects\CPU\docs\cpu_TB.gtkw"
+[timestart] 61190
+[size] 1280 649
+[pos] -87 -42
+*-13.229404 2 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 198
+[sst_expanded] 1
+[sst_vpaned_height] 170
+@29
+cpu_TB.clk
+@28
+cpu_TB.reset
+@24
+cpu_TB.Instruction_Addr[2:0]
+@22
+cpu_TB.Instruction[15:0]
+@24
+cpu_TB.Write_Adr[1:0]
+cpu_TB.Write_Data[7:0]
+cpu_TB.ALU_Result[7:0]
+@28
+cpu_TB.Halt
+cpu_TB.Cout
+cpu_TB.Overflow
+[pattern_trace] 1
+[pattern_trace] 0

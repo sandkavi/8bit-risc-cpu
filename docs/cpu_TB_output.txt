@@ -1,0 +1,299 @@
+VCD info: dumpfile cpu_TB.vcd opened for output.
+
+
+Time =                   0
+clk =0,reset=1
+Instruction_Addr =xxx, Instruction =xxxxxxxxxxxxxxxx
+ALU_opcode =xxx,Write_Adr =xx,Write_Data =  x,Alu_a_inp =  x,Alu_b_inp =  x,Read_data1_op =  x,Read_data2_op =  x
+ALU_Result =  x,Zero =x,Cout =x,Overflow =x,Halt =x
+
+
+
+
+Time =                   5
+clk =1,reset=1
+Instruction_Addr =000, Instruction =1010100000000101
+ALU_opcode =000,Write_Adr =01,Write_Data =  5,Alu_a_inp =  0,Alu_b_inp =  0,Read_data1_op =  0,Read_data2_op =  0
+ALU_Result =  0,Zero =1,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  10
+clk =0,reset=0
+Instruction_Addr =000, Instruction =1010100000000101
+ALU_opcode =000,Write_Adr =01,Write_Data =  5,Alu_a_inp =  0,Alu_b_inp =  0,Read_data1_op =  0,Read_data2_op =  0
+ALU_Result =  0,Zero =1,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  15
+clk =1,reset=0
+Instruction_Addr =001, Instruction =1011000000000011
+ALU_opcode =000,Write_Adr =10,Write_Data =  3,Alu_a_inp =  0,Alu_b_inp =  0,Read_data1_op =  0,Read_data2_op =  0
+ALU_Result =  0,Zero =1,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  20
+clk =0,reset=0
+Instruction_Addr =001, Instruction =1011000000000011
+ALU_opcode =000,Write_Adr =10,Write_Data =  3,Alu_a_inp =  0,Alu_b_inp =  0,Read_data1_op =  0,Read_data2_op =  0
+ALU_Result =  0,Zero =1,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  25
+clk =1,reset=0
+Instruction_Addr =010, Instruction =0001101100000000
+ALU_opcode =000,Write_Adr =11,Write_Data =  8,Alu_a_inp =  5,Alu_b_inp =  3,Read_data1_op =  5,Read_data2_op =  3
+ALU_Result =  8,Zero =0,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  30
+clk =0,reset=0
+Instruction_Addr =010, Instruction =0001101100000000
+ALU_opcode =000,Write_Adr =11,Write_Data =  8,Alu_a_inp =  5,Alu_b_inp =  3,Read_data1_op =  5,Read_data2_op =  3
+ALU_Result =  8,Zero =0,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  35
+clk =1,reset=0
+Instruction_Addr =011, Instruction =0010001100000000
+ALU_opcode =001,Write_Adr =00,Write_Data =  2,Alu_a_inp =  5,Alu_b_inp =  3,Read_data1_op =  5,Read_data2_op =  3
+ALU_Result =  2,Zero =0,Cout =1,Overflow =0,Halt =0
+
+
+
+
+Time =                  40
+clk =0,reset=0
+Instruction_Addr =011, Instruction =0010001100000000
+ALU_opcode =001,Write_Adr =00,Write_Data =  2,Alu_a_inp =  5,Alu_b_inp =  3,Read_data1_op =  5,Read_data2_op =  3
+ALU_Result =  2,Zero =0,Cout =1,Overflow =0,Halt =0
+
+
+
+
+Time =                  45
+clk =1,reset=0
+Instruction_Addr =100, Instruction =0101101100000000
+ALU_opcode =010,Write_Adr =11,Write_Data =  1,Alu_a_inp =  5,Alu_b_inp =  3,Read_data1_op =  5,Read_data2_op =  3
+ALU_Result =  1,Zero =0,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  50
+clk =0,reset=0
+Instruction_Addr =100, Instruction =0101101100000000
+ALU_opcode =010,Write_Adr =11,Write_Data =  1,Alu_a_inp =  5,Alu_b_inp =  3,Read_data1_op =  5,Read_data2_op =  3
+ALU_Result =  1,Zero =0,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  55
+clk =1,reset=0
+Instruction_Addr =101, Instruction =0110001100000000
+ALU_opcode =011,Write_Adr =00,Write_Data =  7,Alu_a_inp =  5,Alu_b_inp =  3,Read_data1_op =  5,Read_data2_op =  3
+ALU_Result =  7,Zero =0,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  60
+clk =0,reset=0
+Instruction_Addr =101, Instruction =0110001100000000
+ALU_opcode =011,Write_Adr =00,Write_Data =  7,Alu_a_inp =  5,Alu_b_inp =  3,Read_data1_op =  5,Read_data2_op =  3
+ALU_Result =  7,Zero =0,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  65
+clk =1,reset=0
+Instruction_Addr =110, Instruction =1000001000000101
+ALU_opcode =000,Write_Adr =00,Write_Data = 10,Alu_a_inp =  5,Alu_b_inp =  5,Read_data1_op =  5,Read_data2_op =  7
+ALU_Result = 10,Zero =0,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  70
+clk =0,reset=0
+Instruction_Addr =110, Instruction =1000001000000101
+ALU_opcode =000,Write_Adr =00,Write_Data = 10,Alu_a_inp =  5,Alu_b_inp =  5,Read_data1_op =  5,Read_data2_op =  7
+ALU_Result = 10,Zero =0,Cout =0,Overflow =0,Halt =0
+
+
+
+
+Time =                  75
+clk =1,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                  80
+clk =0,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                  85
+clk =1,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                  90
+clk =0,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                  95
+clk =1,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 100
+clk =0,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 105
+clk =1,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 110
+clk =0,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 115
+clk =1,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 120
+clk =0,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 125
+clk =1,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 130
+clk =0,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 135
+clk =1,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 140
+clk =0,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 145
+clk =1,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 150
+clk =0,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+
+
+Time =                 155
+clk =1,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+
+C:\Users\KAVIN\OneDrive\VLSI_Projects\CPU\tb\cpu_TB.v:26: $finish called at 1600 (100ps)
+
+
+Time =                 160
+clk =0,reset=0
+Instruction_Addr =111, Instruction =1110000000000000
+ALU_opcode =000,Write_Adr =00,Write_Data = 20,Alu_a_inp = 10,Alu_b_inp = 10,Read_data1_op = 10,Read_data2_op = 10
+ALU_Result = 20,Zero =0,Cout =0,Overflow =0,Halt =1
+
+

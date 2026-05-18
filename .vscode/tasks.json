@@ -35,6 +35,38 @@
                 "clear": true
             },
             "problemMatcher": []
+        },
+        {
+            "label": "Run Verilog TB + Save Output",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/C",
+                "iverilog -o ${fileBasenameNoExtension}.vvp %USERPROFILE%\\OneDrive\\VLSI_Projects\\CPU\\src\\*.v ${file} && vvp ${fileBasenameNoExtension}.vvp > %USERPROFILE%\\OneDrive\\VLSI_Projects\\CPU\\docs\\${fileBasenameNoExtension}_output.txt 2>&1 && echo Done. Output saved to docs\\${fileBasenameNoExtension}_output.txt"
+            ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Verilog TB + GTKWave + Save Output",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/C",
+                "iverilog -o ${fileBasenameNoExtension}.vvp %USERPROFILE%\\OneDrive\\VLSI_Projects\\CPU\\src\\*.v ${file} && vvp ${fileBasenameNoExtension}.vvp > %USERPROFILE%\\OneDrive\\VLSI_Projects\\CPU\\docs\\${fileBasenameNoExtension}_output.txt 2>&1 && gtkwave ${fileBasenameNoExtension}.vcd"
+            ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": []
         }
     ]
 }

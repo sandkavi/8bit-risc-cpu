@@ -12,6 +12,8 @@ cpu cpu_UT(.Instruction_Addr(Instruction_Addr),.Instruction(Instruction),.ALU_op
 
 always #5 clk = ~clk;
 initial begin
+    $dumpfile("cpu_TB.vcd");
+    $dumpvars(0, cpu_TB);
     $monitor("\n\nTime =%d\nclk =%b,reset=%b\nInstruction_Addr =%b, Instruction =%b\nALU_opcode =%b,Write_Adr =%b,Write_Data =%d,Alu_a_inp =%d,Alu_b_inp =%d,Read_data1_op =%d,Read_data2_op =%d\nALU_Result =%d,Zero =%b,Cout =%b,Overflow =%b,Halt =%b\n\n",$time,clk,reset,Instruction_Addr,Instruction,ALU_opcode,Write_Adr,Write_Data,Alu_a_inp,Alu_b_inp,Read_data1_op,Read_data2_op,ALU_Result,Zero,Cout,Overflow,Halt);
 
     clk = 1'b0;
